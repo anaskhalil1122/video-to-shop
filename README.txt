@@ -1,42 +1,10 @@
-VIDEO-TO-SHOP STARTER — QUICK START
+CHINA STORE — LUXURY BLACK VERSION
 
-WHAT THIS IS
-A simple, responsive product showcase website. Visitors arrive from a video link,
-browse products, open product details, and contact the store owner through WhatsApp.
-It does not take payments or collect orders yet.
+Replace the existing index.html, styles.css and script.js in your GitHub repository with these updated files.
+On GitHub: open a file > pencil icon (Edit) > select all old text > paste the matching new file > Commit changes. Repeat for all three files.
 
-FILES
-- index.html   Website structure
-- styles.css   Colors, layout, fonts and responsive design
-- script.js    Store name, WhatsApp number and product information
+If Cloudflare is connected to this repository, a new deployment should start after the commits. Wait for it to finish and refresh your current website URL.
 
-BEFORE SHARING THE WEBSITE
-1. Open script.js.
-2. Change STORE_NAME from VYBE to your store name.
-3. Change WHATSAPP_NUMBER to your full international number using digits only.
-   Example format: 447700900123 (country code + number, no +, spaces or dashes).
-4. Edit the sample products in the products array: name, category, price,
-   description and image URL.
-5. Save and upload the changed files to GitHub.
+WHATSAPP: In script.js replace REPLACE_WITH_YOUR_NUMBER with your international phone number including country code, digits only. Example format: 447700900123. No plus sign, spaces or dashes.
 
-PUBLISH WITH CLOUDFLARE PAGES
-1. Sign in to Cloudflare.
-2. Open Workers & Pages (or Compute > Workers & Pages).
-3. Choose Create application > Pages > Connect to Git.
-4. Select the GitHub repository containing these three files.
-5. For a plain HTML/CSS/JS site, choose no framework / None.
-6. Set the build command to blank and the build output directory to / (root).
-7. Deploy. Cloudflare will give you a pages.dev website address.
-
-GITHUB UPLOAD
-Create a new repository, for example "video-to-shop".
-Upload index.html, styles.css, script.js and README.txt into the repository root.
-Commit the files, then connect that repository in Cloudflare Pages.
-
-IMPORTANT
-- This is a starter/demo with sample products and sample prices. Replace them.
-- Add your WhatsApp number before publishing a real store.
-- Test every WhatsApp link on your phone.
-- Product photos in this demo are remotely hosted sample images. Replace them with
-  images you own or have permission to use.
-- Prices, stock, shipping and product claims must be checked and updated by the owner.
+IMPORTANT: Product names, photos and prices are sample content. Replace them before presenting items as real offers. Confirm stock, pricing, shipping and product claims. Use photos you own or have permission to use.
